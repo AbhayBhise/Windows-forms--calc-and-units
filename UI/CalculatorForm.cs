@@ -117,5 +117,10 @@ namespace DesktopAppAssignment.UI
                 txtDisplay.Text = "0";
             }
         }
+
+        private void centerPanel_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
     }
 }

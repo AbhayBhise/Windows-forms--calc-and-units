@@ -15,252 +15,262 @@ namespace DesktopAppAssignment.UI
 
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
-            this.centerPanel = new System.Windows.Forms.Panel();
-            this.mainLayout = new System.Windows.Forms.TableLayoutPanel();
-            this.grpCategory = new System.Windows.Forms.GroupBox();
-            this.cbCategory = new System.Windows.Forms.ComboBox();
-            this.grpUnits = new System.Windows.Forms.GroupBox();
-            this.lblFrom = new System.Windows.Forms.Label();
-            this.cbFromUnit = new System.Windows.Forms.ComboBox();
-            this.lblTo = new System.Windows.Forms.Label();
-            this.cbToUnit = new System.Windows.Forms.ComboBox();
-            this.grpValues = new System.Windows.Forms.GroupBox();
-            this.txtInput = new System.Windows.Forms.TextBox();
-            this.lblEquals = new System.Windows.Forms.Label();
-            this.txtOutput = new System.Windows.Forms.TextBox();
-            this.lblError = new System.Windows.Forms.Label();
-            this.pnlActions = new System.Windows.Forms.Panel();
-            this.btnConvert = new System.Windows.Forms.Button();
-            this.btnReset = new System.Windows.Forms.Button();
-            this.toolTip = new System.Windows.Forms.ToolTip(this.components);
-            
-            this.centerPanel.SuspendLayout();
-            this.mainLayout.SuspendLayout();
-            this.grpCategory.SuspendLayout();
-            this.grpUnits.SuspendLayout();
-            this.grpValues.SuspendLayout();
-            this.pnlActions.SuspendLayout();
-            this.SuspendLayout();
-            
+            components = new System.ComponentModel.Container();
+            centerPanel = new Panel();
+            mainLayout = new TableLayoutPanel();
+            grpCategory = new GroupBox();
+            cbCategory = new ComboBox();
+            grpUnits = new GroupBox();
+            lblFrom = new Label();
+            cbFromUnit = new ComboBox();
+            lblTo = new Label();
+            cbToUnit = new ComboBox();
+            grpValues = new GroupBox();
+            txtInput = new TextBox();
+            lblEquals = new Label();
+            txtOutput = new TextBox();
+            lblError = new Label();
+            pnlActions = new Panel();
+            btnConvert = new Button();
+            btnReset = new Button();
+            toolTip = new ToolTip(components);
+            centerPanel.SuspendLayout();
+            mainLayout.SuspendLayout();
+            grpCategory.SuspendLayout();
+            grpUnits.SuspendLayout();
+            grpValues.SuspendLayout();
+            pnlActions.SuspendLayout();
+            SuspendLayout();
             // 
             // centerPanel
             // 
-            this.centerPanel.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.centerPanel.Controls.Add(this.mainLayout);
-            this.centerPanel.Location = new System.Drawing.Point(0, 0);
-            this.centerPanel.Name = "centerPanel";
-            this.centerPanel.Size = new System.Drawing.Size(500, 400);
-            this.centerPanel.TabIndex = 0;
+            centerPanel.Anchor = AnchorStyles.None;
+            centerPanel.Controls.Add(mainLayout);
+            centerPanel.Location = new Point(0, 0);
+            centerPanel.Margin = new Padding(3, 4, 3, 4);
+            centerPanel.Name = "centerPanel";
+            centerPanel.Size = new Size(571, 533);
+            centerPanel.TabIndex = 0;
             // 
             // mainLayout
             // 
-            this.mainLayout.ColumnCount = 1;
-            this.mainLayout.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.mainLayout.Controls.Add(this.grpCategory, 0, 0);
-            this.mainLayout.Controls.Add(this.grpUnits, 0, 1);
-            this.mainLayout.Controls.Add(this.grpValues, 0, 2);
-            this.mainLayout.Controls.Add(this.lblError, 0, 3);
-            this.mainLayout.Controls.Add(this.pnlActions, 0, 4);
-            this.mainLayout.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.mainLayout.Location = new System.Drawing.Point(0, 0);
-            this.mainLayout.Name = "mainLayout";
-            this.mainLayout.Padding = new System.Windows.Forms.Padding(20);
-            this.mainLayout.RowCount = 5;
-            this.mainLayout.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 60F));
-            this.mainLayout.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 80F));
-            this.mainLayout.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 80F));
-            this.mainLayout.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 30F));
-            this.mainLayout.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 50F));
-            this.mainLayout.Size = new System.Drawing.Size(500, 400);
-            this.mainLayout.TabIndex = 0;
+            mainLayout.ColumnCount = 1;
+            mainLayout.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100F));
+            mainLayout.Controls.Add(grpCategory, 0, 0);
+            mainLayout.Controls.Add(grpUnits, 0, 1);
+            mainLayout.Controls.Add(grpValues, 0, 2);
+            mainLayout.Controls.Add(lblError, 0, 3);
+            mainLayout.Controls.Add(pnlActions, 0, 4);
+            mainLayout.Dock = DockStyle.Fill;
+            mainLayout.Location = new Point(0, 0);
+            mainLayout.Margin = new Padding(3, 4, 3, 4);
+            mainLayout.Name = "mainLayout";
+            mainLayout.Padding = new Padding(23, 27, 23, 27);
+            mainLayout.RowCount = 5;
+            mainLayout.RowStyles.Add(new RowStyle(SizeType.Absolute, 80F));
+            mainLayout.RowStyles.Add(new RowStyle(SizeType.Absolute, 107F));
+            mainLayout.RowStyles.Add(new RowStyle(SizeType.Absolute, 107F));
+            mainLayout.RowStyles.Add(new RowStyle(SizeType.Absolute, 40F));
+            mainLayout.RowStyles.Add(new RowStyle(SizeType.Absolute, 67F));
+            mainLayout.Size = new Size(571, 533);
+            mainLayout.TabIndex = 0;
             // 
             // grpCategory
             // 
-            this.grpCategory.Controls.Add(this.cbCategory);
-            this.grpCategory.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.grpCategory.Location = new System.Drawing.Point(23, 23);
-            this.grpCategory.Name = "grpCategory";
-            this.grpCategory.Size = new System.Drawing.Size(454, 54);
-            this.grpCategory.TabIndex = 0;
-            this.grpCategory.TabStop = false;
-            this.grpCategory.Text = "1. Select Category";
+            grpCategory.Controls.Add(cbCategory);
+            grpCategory.Dock = DockStyle.Fill;
+            grpCategory.Location = new Point(26, 31);
+            grpCategory.Margin = new Padding(3, 4, 3, 4);
+            grpCategory.Name = "grpCategory";
+            grpCategory.Padding = new Padding(3, 4, 3, 4);
+            grpCategory.Size = new Size(519, 72);
+            grpCategory.TabIndex = 0;
+            grpCategory.TabStop = false;
+            grpCategory.Text = "1. Select Category";
             // 
             // cbCategory
             // 
-            this.cbCategory.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cbCategory.Items.AddRange(new object[] {
-            "Temperature",
-            "Length"});
-            this.cbCategory.Location = new System.Drawing.Point(15, 22);
-            this.cbCategory.Name = "cbCategory";
-            this.cbCategory.Size = new System.Drawing.Size(430, 23);
-            this.cbCategory.TabIndex = 0;
-            this.cbCategory.SelectedIndexChanged += new System.EventHandler(this.CbCategory_SelectedIndexChanged);
+            cbCategory.DropDownStyle = ComboBoxStyle.DropDownList;
+            cbCategory.Items.AddRange(new object[] { "Temperature", "Length" });
+            cbCategory.Location = new Point(17, 29);
+            cbCategory.Margin = new Padding(3, 4, 3, 4);
+            cbCategory.Name = "cbCategory";
+            cbCategory.Size = new Size(491, 28);
+            cbCategory.TabIndex = 0;
+            cbCategory.SelectedIndexChanged += CbCategory_SelectedIndexChanged;
             // 
             // grpUnits
             // 
-            this.grpUnits.Controls.Add(this.lblFrom);
-            this.grpUnits.Controls.Add(this.cbFromUnit);
-            this.grpUnits.Controls.Add(this.lblTo);
-            this.grpUnits.Controls.Add(this.cbToUnit);
-            this.grpUnits.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.grpUnits.Location = new System.Drawing.Point(23, 83);
-            this.grpUnits.Name = "grpUnits";
-            this.grpUnits.Size = new System.Drawing.Size(454, 74);
-            this.grpUnits.TabIndex = 1;
-            this.grpUnits.TabStop = false;
-            this.grpUnits.Text = "2. Select Units";
+            grpUnits.Controls.Add(lblFrom);
+            grpUnits.Controls.Add(cbFromUnit);
+            grpUnits.Controls.Add(lblTo);
+            grpUnits.Controls.Add(cbToUnit);
+            grpUnits.Dock = DockStyle.Fill;
+            grpUnits.Location = new Point(26, 111);
+            grpUnits.Margin = new Padding(3, 4, 3, 4);
+            grpUnits.Name = "grpUnits";
+            grpUnits.Padding = new Padding(3, 4, 3, 4);
+            grpUnits.Size = new Size(519, 99);
+            grpUnits.TabIndex = 1;
+            grpUnits.TabStop = false;
+            grpUnits.Text = "2. Select Units";
             // 
             // lblFrom
             // 
-            this.lblFrom.AutoSize = true;
-            this.lblFrom.Location = new System.Drawing.Point(15, 25);
-            this.lblFrom.Name = "lblFrom";
-            this.lblFrom.Size = new System.Drawing.Size(38, 15);
-            this.lblFrom.TabIndex = 0;
-            this.lblFrom.Text = "From:";
+            lblFrom.AutoSize = true;
+            lblFrom.Location = new Point(17, 33);
+            lblFrom.Name = "lblFrom";
+            lblFrom.Size = new Size(46, 20);
+            lblFrom.TabIndex = 0;
+            lblFrom.Text = "From:";
             // 
             // cbFromUnit
             // 
-            this.cbFromUnit.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cbFromUnit.Location = new System.Drawing.Point(70, 22);
-            this.cbFromUnit.Name = "cbFromUnit";
-            this.cbFromUnit.Size = new System.Drawing.Size(150, 23);
-            this.cbFromUnit.TabIndex = 1;
-            this.cbFromUnit.SelectedIndexChanged += new System.EventHandler(this.Control_PerformConversionTrigger);
+            cbFromUnit.DropDownStyle = ComboBoxStyle.DropDownList;
+            cbFromUnit.Location = new Point(80, 29);
+            cbFromUnit.Margin = new Padding(3, 4, 3, 4);
+            cbFromUnit.Name = "cbFromUnit";
+            cbFromUnit.Size = new Size(171, 28);
+            cbFromUnit.TabIndex = 1;
+            cbFromUnit.SelectedIndexChanged += Control_PerformConversionTrigger;
             // 
             // lblTo
             // 
-            this.lblTo.AutoSize = true;
-            this.lblTo.Location = new System.Drawing.Point(240, 25);
-            this.lblTo.Name = "lblTo";
-            this.lblTo.Size = new System.Drawing.Size(22, 15);
-            this.lblTo.TabIndex = 2;
-            this.lblTo.Text = "To:";
+            lblTo.AutoSize = true;
+            lblTo.Location = new Point(274, 33);
+            lblTo.Name = "lblTo";
+            lblTo.Size = new Size(28, 20);
+            lblTo.TabIndex = 2;
+            lblTo.Text = "To:";
             // 
             // cbToUnit
             // 
-            this.cbToUnit.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cbToUnit.Location = new System.Drawing.Point(280, 22);
-            this.cbToUnit.Name = "cbToUnit";
-            this.cbToUnit.Size = new System.Drawing.Size(165, 23);
-            this.cbToUnit.TabIndex = 3;
-            this.cbToUnit.SelectedIndexChanged += new System.EventHandler(this.Control_PerformConversionTrigger);
+            cbToUnit.DropDownStyle = ComboBoxStyle.DropDownList;
+            cbToUnit.Location = new Point(320, 29);
+            cbToUnit.Margin = new Padding(3, 4, 3, 4);
+            cbToUnit.Name = "cbToUnit";
+            cbToUnit.Size = new Size(188, 28);
+            cbToUnit.TabIndex = 3;
+            cbToUnit.SelectedIndexChanged += Control_PerformConversionTrigger;
             // 
             // grpValues
             // 
-            this.grpValues.Controls.Add(this.txtInput);
-            this.grpValues.Controls.Add(this.lblEquals);
-            this.grpValues.Controls.Add(this.txtOutput);
-            this.grpValues.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.grpValues.Location = new System.Drawing.Point(23, 163);
-            this.grpValues.Name = "grpValues";
-            this.grpValues.Size = new System.Drawing.Size(454, 74);
-            this.grpValues.TabIndex = 2;
-            this.grpValues.TabStop = false;
-            this.grpValues.Text = "3. Enter Value";
+            grpValues.Controls.Add(txtInput);
+            grpValues.Controls.Add(lblEquals);
+            grpValues.Controls.Add(txtOutput);
+            grpValues.Dock = DockStyle.Fill;
+            grpValues.Location = new Point(26, 218);
+            grpValues.Margin = new Padding(3, 4, 3, 4);
+            grpValues.Name = "grpValues";
+            grpValues.Padding = new Padding(3, 4, 3, 4);
+            grpValues.Size = new Size(519, 99);
+            grpValues.TabIndex = 2;
+            grpValues.TabStop = false;
+            grpValues.Text = "3. Enter Value";
+            grpValues.Enter += grpValues_Enter;
             // 
             // txtInput
             // 
-            this.txtInput.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.txtInput.Location = new System.Drawing.Point(15, 30);
-            this.txtInput.Name = "txtInput";
-            this.txtInput.Size = new System.Drawing.Size(180, 29);
-            this.txtInput.TabIndex = 0;
-            this.toolTip.SetToolTip(this.txtInput, "Enter the numeric value to convert");
-            this.txtInput.TextChanged += new System.EventHandler(this.Control_PerformConversionTrigger);
+            txtInput.Font = new Font("Segoe UI", 12F);
+            txtInput.Location = new Point(17, 40);
+            txtInput.Margin = new Padding(3, 4, 3, 4);
+            txtInput.Name = "txtInput";
+            txtInput.Size = new Size(205, 34);
+            txtInput.TabIndex = 0;
+            toolTip.SetToolTip(txtInput, "Enter the numeric value to convert");
+            txtInput.TextChanged += Control_PerformConversionTrigger;
             // 
             // lblEquals
             // 
-            this.lblEquals.AutoSize = true;
-            this.lblEquals.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point);
-            this.lblEquals.Location = new System.Drawing.Point(210, 32);
-            this.lblEquals.Name = "lblEquals";
-            this.lblEquals.Size = new System.Drawing.Size(21, 21);
-            this.lblEquals.TabIndex = 1;
-            this.lblEquals.Text = "=";
+            lblEquals.AutoSize = true;
+            lblEquals.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+            lblEquals.Location = new Point(240, 43);
+            lblEquals.Name = "lblEquals";
+            lblEquals.Size = new Size(26, 28);
+            lblEquals.TabIndex = 1;
+            lblEquals.Text = "=";
             // 
             // txtOutput
             // 
-            this.txtOutput.BackColor = System.Drawing.Color.WhiteSmoke;
-            this.txtOutput.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.txtOutput.Location = new System.Drawing.Point(240, 30);
-            this.txtOutput.Name = "txtOutput";
-            this.txtOutput.ReadOnly = true;
-            this.txtOutput.Size = new System.Drawing.Size(205, 29);
-            this.txtOutput.TabIndex = 2;
-            this.toolTip.SetToolTip(this.txtOutput, "Converted result appears here");
+            txtOutput.BackColor = Color.WhiteSmoke;
+            txtOutput.Font = new Font("Segoe UI", 12F);
+            txtOutput.Location = new Point(274, 40);
+            txtOutput.Margin = new Padding(3, 4, 3, 4);
+            txtOutput.Name = "txtOutput";
+            txtOutput.ReadOnly = true;
+            txtOutput.Size = new Size(234, 34);
+            txtOutput.TabIndex = 2;
+            toolTip.SetToolTip(txtOutput, "Converted result appears here");
             // 
             // lblError
             // 
-            this.lblError.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.lblError.ForeColor = System.Drawing.Color.Red;
-            this.lblError.Location = new System.Drawing.Point(23, 240);
-            this.lblError.Name = "lblError";
-            this.lblError.Size = new System.Drawing.Size(454, 30);
-            this.lblError.TabIndex = 3;
-            this.lblError.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            lblError.Dock = DockStyle.Fill;
+            lblError.ForeColor = Color.Red;
+            lblError.Location = new Point(26, 321);
+            lblError.Name = "lblError";
+            lblError.Size = new Size(519, 40);
+            lblError.TabIndex = 3;
+            lblError.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // pnlActions
             // 
-            this.pnlActions.Controls.Add(this.btnConvert);
-            this.pnlActions.Controls.Add(this.btnReset);
-            this.pnlActions.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pnlActions.Location = new System.Drawing.Point(23, 273);
-            this.pnlActions.Name = "pnlActions";
-            this.pnlActions.Size = new System.Drawing.Size(454, 104);
-            this.pnlActions.TabIndex = 4;
+            pnlActions.Controls.Add(btnConvert);
+            pnlActions.Controls.Add(btnReset);
+            pnlActions.Dock = DockStyle.Fill;
+            pnlActions.Location = new Point(26, 365);
+            pnlActions.Margin = new Padding(3, 4, 3, 4);
+            pnlActions.Name = "pnlActions";
+            pnlActions.Size = new Size(519, 137);
+            pnlActions.TabIndex = 4;
             // 
             // btnConvert
             // 
-            this.btnConvert.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(120)))), ((int)(((byte)(215)))));
-            this.btnConvert.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnConvert.ForeColor = System.Drawing.Color.White;
-            this.btnConvert.Location = new System.Drawing.Point(130, 0);
-            this.btnConvert.Name = "btnConvert";
-            this.btnConvert.Size = new System.Drawing.Size(100, 40);
-            this.btnConvert.TabIndex = 0;
-            this.btnConvert.Text = "Convert";
-            this.btnConvert.UseVisualStyleBackColor = false;
-            this.btnConvert.Click += new System.EventHandler(this.Control_PerformConversionTrigger);
+            btnConvert.BackColor = Color.FromArgb(0, 120, 215);
+            btnConvert.Cursor = Cursors.Hand;
+            btnConvert.ForeColor = Color.White;
+            btnConvert.Location = new Point(149, 0);
+            btnConvert.Margin = new Padding(3, 4, 3, 4);
+            btnConvert.Name = "btnConvert";
+            btnConvert.Size = new Size(114, 53);
+            btnConvert.TabIndex = 0;
+            btnConvert.Text = "Convert";
+            btnConvert.UseVisualStyleBackColor = false;
+            btnConvert.Click += Control_PerformConversionTrigger;
             // 
             // btnReset
             // 
-            this.btnReset.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnReset.Location = new System.Drawing.Point(240, 0);
-            this.btnReset.Name = "btnReset";
-            this.btnReset.Size = new System.Drawing.Size(100, 40);
-            this.btnReset.TabIndex = 1;
-            this.btnReset.Text = "Reset";
-            this.btnReset.UseVisualStyleBackColor = true;
-            this.btnReset.Click += new System.EventHandler(this.BtnReset_Click);
+            btnReset.Cursor = Cursors.Hand;
+            btnReset.Location = new Point(274, 0);
+            btnReset.Margin = new Padding(3, 4, 3, 4);
+            btnReset.Name = "btnReset";
+            btnReset.Size = new Size(114, 53);
+            btnReset.TabIndex = 1;
+            btnReset.Text = "Reset";
+            btnReset.UseVisualStyleBackColor = true;
+            btnReset.Click += BtnReset_Click;
             // 
             // UnitConverterForm
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.WhiteSmoke;
-            this.ClientSize = new System.Drawing.Size(500, 400);
-            this.Controls.Add(this.centerPanel);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.Sizable;
-            this.MaximizeBox = true;
-            this.MinimizeBox = true;
-            this.Name = "UnitConverterForm";
-            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
-            this.Text = "Unit Converter";
-            this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
-            this.Resize += new System.EventHandler(this.UnitConverterForm_Resize);
-            
-            this.centerPanel.ResumeLayout(false);
-            this.mainLayout.ResumeLayout(false);
-            this.grpCategory.ResumeLayout(false);
-            this.grpUnits.ResumeLayout(false);
-            this.grpUnits.PerformLayout();
-            this.grpValues.ResumeLayout(false);
-            this.grpValues.PerformLayout();
-            this.pnlActions.ResumeLayout(false);
-            this.ResumeLayout(false);
+            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.WhiteSmoke;
+            ClientSize = new Size(571, 533);
+            Controls.Add(centerPanel);
+            Margin = new Padding(3, 4, 3, 4);
+            Name = "UnitConverterForm";
+            StartPosition = FormStartPosition.CenterParent;
+            Text = "Unit Converter";
+            WindowState = FormWindowState.Maximized;
+            Resize += UnitConverterForm_Resize;
+            centerPanel.ResumeLayout(false);
+            mainLayout.ResumeLayout(false);
+            grpCategory.ResumeLayout(false);
+            grpUnits.ResumeLayout(false);
+            grpUnits.PerformLayout();
+            grpValues.ResumeLayout(false);
+            grpValues.PerformLayout();
+            pnlActions.ResumeLayout(false);
+            ResumeLayout(false);
         }
 
         private System.Windows.Forms.Panel centerPanel;

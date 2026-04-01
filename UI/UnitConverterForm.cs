@@ -28,7 +28,7 @@ namespace DesktopAppAssignment.UI
         private void CbCategory_SelectedIndexChanged(object sender, EventArgs e)
         {
             string category = cbCategory.SelectedItem.ToString();
-            
+
             cbFromUnit.Items.Clear();
             cbToUnit.Items.Clear();
 
@@ -117,6 +117,11 @@ namespace DesktopAppAssignment.UI
                 lblError.Text = $"Error during conversion: {ex.Message}";
                 txtOutput.Text = "Error";
             }
+        }
+
+        private void grpValues_Enter(object sender, EventArgs e)
+        {
+
         }
     }
 }
